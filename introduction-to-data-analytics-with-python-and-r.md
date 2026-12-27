@@ -1,3 +1,9 @@
+# Data Analytics
+
+- **Topic:** Data Analytics
+
+- **Instructor: RAHUL KP**
+
 ## What Is Data Analytics?
 
 **Data analytics** is the process of collecting, cleaning, transforming, and examining raw data to answer questions, spot patterns, forecast outcomes, and guide decisions. In practice, it spans four levels:
